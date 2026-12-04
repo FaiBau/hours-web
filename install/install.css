@@ -1,0 +1,19 @@
+/* Install pages of the Hours web app (/install/, /installieren/). Colours from the app (constants/theme.ts). */
+:root { color-scheme: light dark; --bg: #F8FBEE; --card: #EDF3DC; --text: #1B2412; --muted: #4F5B3B; --lime: #9FC93A; --ink: #111111; }
+@media (prefers-color-scheme: dark) { :root { --bg: #10150A; --card: #1C2414; --text: #EEF3E4; --muted: #B9C4A6; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 20px 48px; }
+.hero { display: flex; gap: 16px; align-items: center; background: var(--lime); color: var(--ink); border-radius: 24px; padding: 20px; }
+.hero img { border-radius: 16px; flex: none; }
+.hero h1 { margin: 0; font-size: 1.6rem; }
+.hero p { margin: 4px 0 0; }
+.lang { text-align: right; margin: 8px 4px; }
+a { color: inherit; }
+.button { display: flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 26px; background: var(--lime); color: var(--ink); font-weight: 700; text-decoration: none; margin: 8px 0 24px; }
+.button:focus-visible, a:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+section { background: var(--card); border-radius: 20px; padding: 4px 20px 12px; margin-bottom: 16px; }
+h2 { font-size: 1.2rem; margin: 16px 0 8px; }
+li { margin: 6px 0; }
+.note { color: var(--muted); font-size: 0.95rem; }
+footer { color: var(--muted); font-size: 0.9rem; text-align: center; margin-top: 32px; }
