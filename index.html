@@ -26,6 +26,31 @@
   <meta name="theme-color" content="#9FC93A">
 <link rel="preload" href="/_expo/static/css/native-tabs.module-c5e56d70fa376114bb273dcc4705ec0c.css" as="style">
 <link rel="stylesheet" href="/_expo/static/css/native-tabs.module-c5e56d70fa376114bb273dcc4705ec0c.css">
+    <script>
+      (function () {
+        function works(name) {
+          try { var s = window[name]; s.setItem('__hours_test', '1'); s.removeItem('__hours_test'); return true; } catch (e) { return false; }
+        }
+        function memory() {
+          var data = {};
+          return {
+            getItem: function (k) { return Object.prototype.hasOwnProperty.call(data, k) ? data[k] : null; },
+            setItem: function (k, v) { data[k] = String(v); },
+            removeItem: function (k) { delete data[k]; },
+            clear: function () { data = {}; },
+            key: function (i) { return Object.keys(data)[i] || null; },
+            get length() { return Object.keys(data).length; }
+          };
+        }
+        ['localStorage', 'sessionStorage'].forEach(function (name) {
+          if (works(name)) return;
+          try {
+            Object.defineProperty(window, name, { value: memory(), configurable: true, writable: true });
+            window.__hoursMemoryStorage = true;
+          } catch (e) {}
+        });
+      })();
+    </script>
     <meta name="description" content="Hours – the skill offering community in Berlin." />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
@@ -70,7 +95,7 @@
     <link rel="preload" as="script" href="/_expo/static/js/web/[id]-a8739474d293265e7c3790c9efabbf37.js">
     <link rel="preload" as="script" href="/_expo/static/js/web/[id]-b40eaab021716ad71194c6a381bd70a7.js">
     <link rel="preload" as="script" href="/_expo/static/js/web/_layout-4ebd6fbfe1ae98da4d79c1a7bd9febd3.js">
-    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-7a1c88528b7871a87d75c0e87c2fe573.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-5d8ff67e1dd8dc817aa4a12ebeb9889f.js">
     <link rel="preload" as="script" href="/_expo/static/js/web/_layout-ba6b9155d79e0f556253b15c1f6a9486.js">
   </head>
 
@@ -122,6 +147,6 @@
         observer.observe(root, { childList: true, subtree: true, characterData: true });
       })();
     </script>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-852cfd124ba251ce4afb9a697cab0118.js" defer></script><script src="/_expo/static/js/web/__common-271786113de6cb5ed2a158c73973f154.js" defer></script><script src="/_expo/static/js/web/entry-8be94db46f19c413288a5be5976ebf38.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-852cfd124ba251ce4afb9a697cab0118.js" defer></script><script src="/_expo/static/js/web/__common-271786113de6cb5ed2a158c73973f154.js" defer></script><script src="/_expo/static/js/web/entry-9b8f0522153c333e519b20583f1b3295.js" defer></script>
 </body>
 </html>
