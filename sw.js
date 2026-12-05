@@ -3,7 +3,7 @@
  * - Makes the app installable ("Add to Home Screen") and opens it without a network after the first visit.
  * - Never caches Supabase or any other site: data always comes fresh from the network.
  * - Shows web push notifications and opens the right screen when one is tapped.
- * 20261204T2308-3352ac5 is replaced by scripts/build-web.mjs, so every release gets a fresh cache.
+ * 20261205T1630-c24f32d is replaced by scripts/build-web.mjs, so every release gets a fresh cache.
  */
 const CACHE = 'hours-BUILD_ID';
 
@@ -32,8 +32,11 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put('/', copy));
+          // Only an app page becomes the offline shell: the install pages are separate HTML files.
+          if (response.ok && !/^\/install(ieren)?(\/|$)/.test(url.pathname)) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put('/', copy));
+          }
           return response;
         })
         .catch(() => caches.match('/')),
