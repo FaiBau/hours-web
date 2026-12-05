@@ -70,7 +70,7 @@
     <link rel="preload" as="script" href="/_expo/static/js/web/[id]-a8739474d293265e7c3790c9efabbf37.js">
     <link rel="preload" as="script" href="/_expo/static/js/web/[id]-b40eaab021716ad71194c6a381bd70a7.js">
     <link rel="preload" as="script" href="/_expo/static/js/web/_layout-4ebd6fbfe1ae98da4d79c1a7bd9febd3.js">
-    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-97b37a2c328ae52bc2b0fbbbb0722a40.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-7a1c88528b7871a87d75c0e87c2fe573.js">
     <link rel="preload" as="script" href="/_expo/static/js/web/_layout-ba6b9155d79e0f556253b15c1f6a9486.js">
   </head>
 
@@ -79,18 +79,42 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-    <div id="boot" role="status" style="position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#fff;font:17px/1.5 -apple-system,system-ui,sans-serif;color:#18201a;text-align:center;padding:24px">
-      <div>
-        <div style="width:72px;height:72px;margin:0 auto 16px;border-radius:18px;background:#9FC93A;color:#fff;font:700 22px/72px -apple-system,system-ui,sans-serif">hours</div>
+    <div id="boot" role="status" style="position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#fff;font:17px/1.5 -apple-system,system-ui,sans-serif;color:#18201a;text-align:center;padding:24px;overflow:auto">
+      <div style="max-width:420px">
+        <img src="/icons/apple-touch-icon.png" width="80" height="80" alt="Hours" style="display:block;margin:0 auto 16px;border-radius:18px">
         <p style="margin:0">Hours lädt …<br><span style="color:#56604f">Hours is loading …</span></p>
         <p id="boot-slow" style="display:none;margin:16px 0 0;color:#56604f;font-size:15px">Dauert es lange? Prüfe deine Internetverbindung und lade die Seite neu.<br>Taking long? Check your internet connection and reload the page.</p>
+        <p id="boot-info" style="display:none;margin:16px 0 0;color:#8a8f86;font-size:12px;line-height:1.4;word-break:break-word;text-align:left"></p>
       </div>
     </div>
     <script>
       (function () {
         var boot = document.getElementById('boot');
         var root = document.getElementById('root');
-        var timer = setTimeout(function () { document.getElementById('boot-slow').style.display = 'block'; }, 15000);
+        var info = document.getElementById('boot-info');
+        var started = Date.now();
+        var errors = [];
+        function show() {
+          var ua = navigator.userAgent;
+          var os = (ua.match(/OS (\d+[_\d]*)/) || ua.match(/Version\/([\d.]+)/) || ['', '?'])[1].replace(/_/g, '.');
+          var lines = ['Info for Hours (send a screenshot to info@hours.berlin):',
+            'System ' + os + ' · ' + Math.round((Date.now() - started) / 1000) + ' s · page parts ' + (root ? root.getElementsByTagName('*').length : -1)];
+          info.textContent = lines.concat(errors.slice(0, 4)).join('\n');
+          info.style.whiteSpace = 'pre-wrap';
+          info.style.display = 'block';
+        }
+        window.addEventListener('error', function (e) {
+          var t = e.target;
+          if (t && t !== window && (t.src || t.href)) errors.push('Not loaded: ' + String(t.src || t.href).split('/').pop());
+          else errors.push('Error: ' + String(e.message || e.error || 'unknown').slice(0, 200) + (e.filename ? ' (' + e.filename.split('/').pop() + ':' + e.lineno + ')' : ''));
+          if (boot.isConnected) show();
+        }, true);
+        window.addEventListener('unhandledrejection', function (e) {
+          var r = e.reason;
+          errors.push('Error: ' + String((r && (r.message || r)) || 'unknown').slice(0, 200));
+          if (boot.isConnected) show();
+        });
+        var timer = setTimeout(function () { document.getElementById('boot-slow').style.display = 'block'; show(); }, 15000);
         function check() {
           if (root && root.innerText && root.innerText.trim()) { clearTimeout(timer); observer.disconnect(); boot.remove(); }
         }
@@ -98,6 +122,6 @@
         observer.observe(root, { childList: true, subtree: true, characterData: true });
       })();
     </script>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-852cfd124ba251ce4afb9a697cab0118.js" defer></script><script src="/_expo/static/js/web/__common-271786113de6cb5ed2a158c73973f154.js" defer></script><script src="/_expo/static/js/web/entry-f992f7d6b07c9c5164ab561ddc6b7dad.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-852cfd124ba251ce4afb9a697cab0118.js" defer></script><script src="/_expo/static/js/web/__common-271786113de6cb5ed2a158c73973f154.js" defer></script><script src="/_expo/static/js/web/entry-8be94db46f19c413288a5be5976ebf38.js" defer></script>
 </body>
 </html>
