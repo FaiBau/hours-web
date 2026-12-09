@@ -60,8 +60,14 @@
     <link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
     <script>
+      // No service worker inside the browsers of Instagram, Facebook and TikTok (9 Dec 2026: the app
+      // failed to load in Instagram on Android); one left from an earlier visit is removed.
       if ('serviceWorker' in navigator) {
-        window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js'); });
+        if (/Instagram|FBAN|FBAV|FB_IAB|musical_ly|BytedanceWebview|TikTok/i.test(navigator.userAgent)) {
+          navigator.serviceWorker.getRegistrations().then(function (list) { list.forEach(function (r) { r.unregister(); }); });
+        } else {
+          window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js'); });
+        }
       }
     </script>
       <link rel="preload" as="script" href="/_expo/static/js/web/approvals-3b5e692ac2d69827640f6ffaa1f63659.js">
@@ -94,9 +100,9 @@
     <link rel="preload" as="script" href="/_expo/static/js/web/[id]-0675415c9c4311e7c23bb7492ecc9e2d.js">
     <link rel="preload" as="script" href="/_expo/static/js/web/[id]-a8739474d293265e7c3790c9efabbf37.js">
     <link rel="preload" as="script" href="/_expo/static/js/web/[id]-b40eaab021716ad71194c6a381bd70a7.js">
-    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-0aa40a699cc5b61afa1d73c63cb17013.js">
     <link rel="preload" as="script" href="/_expo/static/js/web/_layout-4ebd6fbfe1ae98da4d79c1a7bd9febd3.js">
     <link rel="preload" as="script" href="/_expo/static/js/web/_layout-ba6b9155d79e0f556253b15c1f6a9486.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-f19b6bca3539e2ae11fd36ae1e2dffca.js">
   </head>
 
   <body>
@@ -147,6 +153,6 @@
         observer.observe(root, { childList: true, subtree: true, characterData: true });
       })();
     </script>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-852cfd124ba251ce4afb9a697cab0118.js" defer></script><script src="/_expo/static/js/web/__common-2b12267e258b86001d4f0f2d49ac81f3.js" defer></script><script src="/_expo/static/js/web/entry-1a1cf1d9503c1bf59970e3719bb3b6b6.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-852cfd124ba251ce4afb9a697cab0118.js" defer></script><script src="/_expo/static/js/web/__common-2b12267e258b86001d4f0f2d49ac81f3.js" defer></script><script src="/_expo/static/js/web/entry-372eea4ae859ef9a17872021d9f6c6e0.js" defer></script>
 </body>
 </html>
