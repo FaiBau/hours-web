@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Hours</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <meta name="theme-color" content="#9FC93A">
+<link rel="preload" href="/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css" as="style">
+<link rel="stylesheet" href="/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css">
+    <script>
+      (function () {
+        function works(name) {
+          try { var s = window[name]; s.setItem('__hours_test', '1'); s.removeItem('__hours_test'); return true; } catch (e) { return false; }
+        }
+        function memory() {
+          var data = {};
+          return {
+            getItem: function (k) { return Object.prototype.hasOwnProperty.call(data, k) ? data[k] : null; },
+            setItem: function (k, v) { data[k] = String(v); },
+            removeItem: function (k) { delete data[k]; },
+            clear: function () { data = {}; },
+            key: function (i) { return Object.keys(data)[i] || null; },
+            get length() { return Object.keys(data).length; }
+          };
+        }
+        ['localStorage', 'sessionStorage'].forEach(function (name) {
+          if (works(name)) return;
+          try {
+            Object.defineProperty(window, name, { value: memory(), configurable: true, writable: true });
+            window.__hoursMemoryStorage = true;
+          } catch (e) {}
+        });
+      })();
+    </script>
+    <meta name="description" content="Hours – the skill offering community in Berlin." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Hours" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js'); });
+      }
+    </script>
+      <link rel="preload" as="script" href="/_expo/static/js/web/approvals-3b5e692ac2d69827640f6ffaa1f63659.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/blocked-3bd2e8e8502944e33de0130279b897f3.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/contributions-d060a98e27dde991f8849546f438af24.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/create-410f7d2258c4191a00dbb5134e96a563.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/deals-a6af55dd5ab89ffe9f9a481d0ee39d41.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/deals-f1ad61a54c1e8656970c12b0c738796e.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/disputes-190d7d82d96496ab29a160d71ca3b685.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/edit-3f3a7829901b6b19ad7e22236a2aae83.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/guidelines-123d7d56f82a7a7846546456fc06fedc.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/history-a76527b952cf1612761afc10add26a33.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/inbox-128a6c0afa702cd28baa51e76bad58f6.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/index-2956666739524443d6da8ebdd8ce90bc.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/index-dd2eb43f32bfe501855882a944dc6f9b.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/listings-82e2c283f020196b291b3ce95bb48701.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/me-1d182f509e58b4f223e9f9bc4d3cc651.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/my-listings-b703b2d1f33aa26743e506d41c7c5de9.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/my-skills-72ecf85ddd1dae3432566340c4c45f36.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/name-setup-ee24f45161abbcc686e4b5ded0411d6f.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/polls-a8b79a15a73d5055731bddaf84142b73.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/reports-80278977f481b5069d174e1022e3674c.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/sign-in-8439f4b745e0ba96412917d0e033e6a6.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/skill-suggestions-5dcc50f73471c95a1b7eb63580457612.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/skills-setup-549885dba4a9a4d256ad5963bf69f608.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/welcome-e1b94a96ceda5ff6ccd7a33f7c5ca5a9.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/[deal]-5513a2bd747eda6de034d8a1a2d3ebdc.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/[deal]-bd2826ef1611674824ffb9782157cc84.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/[id]-04596b361eb48f7c3504a7e40fd2aa51.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/[id]-0675415c9c4311e7c23bb7492ecc9e2d.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/[id]-a8739474d293265e7c3790c9efabbf37.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/[id]-b40eaab021716ad71194c6a381bd70a7.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-0aa40a699cc5b61afa1d73c63cb17013.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-4ebd6fbfe1ae98da4d79c1a7bd9febd3.js">
+    <link rel="preload" as="script" href="/_expo/static/js/web/_layout-ba6b9155d79e0f556253b15c1f6a9486.js">
+  </head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+    <div id="boot" role="status" style="position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#fff;font:17px/1.5 -apple-system,system-ui,sans-serif;color:#18201a;text-align:center;padding:24px;overflow:auto">
+      <div style="max-width:420px">
+        <img src="/icons/apple-touch-icon.png" width="80" height="80" alt="Hours" style="display:block;margin:0 auto 16px;border-radius:18px">
+        <p style="margin:0">Hours lädt …<br><span style="color:#56604f">Hours is loading …</span></p>
+        <p id="boot-slow" style="display:none;margin:16px 0 0;color:#56604f;font-size:15px">Dauert es lange? Prüfe deine Internetverbindung und lade die Seite neu.<br>Taking long? Check your internet connection and reload the page.</p>
+        <p id="boot-info" style="display:none;margin:16px 0 0;color:#8a8f86;font-size:12px;line-height:1.4;word-break:break-word;text-align:left"></p>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var boot = document.getElementById('boot');
+        var root = document.getElementById('root');
+        var info = document.getElementById('boot-info');
+        var started = Date.now();
+        var errors = [];
+        function show() {
+          var ua = navigator.userAgent;
+          var os = (ua.match(/OS (\d+[_\d]*)/) || ua.match(/Version\/([\d.]+)/) || ['', '?'])[1].replace(/_/g, '.');
+          var lines = ['Info for Hours (send a screenshot to info@hours.berlin):',
+            'System ' + os + ' · ' + Math.round((Date.now() - started) / 1000) + ' s · page parts ' + (root ? root.getElementsByTagName('*').length : -1)];
+          info.textContent = lines.concat(errors.slice(0, 4)).join('\n');
+          info.style.whiteSpace = 'pre-wrap';
+          info.style.display = 'block';
+        }
+        window.addEventListener('error', function (e) {
+          var t = e.target;
+          if (t && t !== window && (t.src || t.href)) errors.push('Not loaded: ' + String(t.src || t.href).split('/').pop());
+          else errors.push('Error: ' + String(e.message || e.error || 'unknown').slice(0, 200) + (e.filename ? ' (' + e.filename.split('/').pop() + ':' + e.lineno + ')' : ''));
+          if (boot.isConnected) show();
+        }, true);
+        window.addEventListener('unhandledrejection', function (e) {
+          var r = e.reason;
+          errors.push('Error: ' + String((r && (r.message || r)) || 'unknown').slice(0, 200));
+          if (boot.isConnected) show();
+        });
+        var timer = setTimeout(function () { document.getElementById('boot-slow').style.display = 'block'; show(); }, 15000);
+        function check() {
+          if (root && root.innerText && root.innerText.trim()) { clearTimeout(timer); observer.disconnect(); boot.remove(); }
+        }
+        var observer = new MutationObserver(check);
+        observer.observe(root, { childList: true, subtree: true, characterData: true });
+      })();
+    </script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-852cfd124ba251ce4afb9a697cab0118.js" defer></script><script src="/_expo/static/js/web/__common-2b12267e258b86001d4f0f2d49ac81f3.js" defer></script><script src="/_expo/static/js/web/entry-1a1cf1d9503c1bf59970e3719bb3b6b6.js" defer></script>
+</body>
+</html>
