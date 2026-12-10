@@ -39,7 +39,7 @@
 
     <section>
       <h2>Android</h2>
-      <p>Hol dir die Hours-App in <a href="/android">Google Play</a>. Wenn dir die Web-App lieber ist:</p>
+      <p>Hol dir die Hours-App in <a href="https://play.google.com/store/apps/details?id=berlin.hours.app&amp;hl=de">Google Play</a>. Wenn dir die Web-App lieber ist:</p>
       <ol>
         <li>Öffne <strong>app.hours.berlin</strong> in <strong>Chrome</strong>.</li>
         <li>Tippe auf das Menü (⋮) und wähle <strong>Zum Startbildschirm hinzufügen</strong> oder <strong>App installieren</strong>.</li>
@@ -61,5 +61,14 @@
       <a href="https://hours.berlin/de/impressum.html">Impressum</a>
     </footer>
   </main>
+<script>
+  /* Inside Instagram's browser on Android a play.google.com link does nothing (owner, 9 Dec 2026).
+     There, Google Play links open the Play Store app through an intent:// link; elsewhere nothing changes. */
+  if (/Android/i.test(navigator.userAgent)) {
+    document.querySelectorAll('a[href^="https://play.google.com/store/apps/details?id=berlin.hours.app"]').forEach(function (a) {
+      a.href = 'intent://details?id=berlin.hours.app#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' + encodeURIComponent(a.href) + ';end';
+    });
+  }
+</script>
 </body>
 </html>
