@@ -3,7 +3,7 @@
  * - Makes the app installable ("Add to Home Screen") and opens it without a network after the first visit.
  * - Never caches Supabase or any other site: data always comes fresh from the network.
  * - Shows web push notifications and opens the right screen when one is tapped.
- * 20261218T0412-ce2b707 is replaced by scripts/build-web.mjs, so every release gets a fresh cache.
+ * 20261219T0206-0704517 is replaced by scripts/build-web.mjs, so every release gets a fresh cache.
  */
 const CACHE = 'hours-BUILD_ID';
 

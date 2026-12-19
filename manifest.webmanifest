@@ -1,7 +1,7 @@
 {
   "name": "Hours",
   "short_name": "Hours",
-  "description": "The skill offering community in Berlin.",
+  "description": "The skill-offering platform.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
