@@ -1,4 +1,4 @@
-var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="329d42cf-8497-4c03-9224-d32834356589",_sentryDebugIdIdentifier="sentry-dbid-329d42cf-8497-4c03-9224-d32834356589")}catch(e){}
+var _sentryDebugIds,_sentryDebugIdIdentifier;void 0===_sentryDebugIds&&(_sentryDebugIds={});try{var stack=(new Error).stack;stack&&(_sentryDebugIds[stack]="402aaa8c-03e4-4231-85e0-67880081abea",_sentryDebugIdIdentifier="sentry-dbid-402aaa8c-03e4-4231-85e0-67880081abea")}catch(e){}
 var SENTRY_RELEASE;SENTRY_RELEASE={name: "Hours", version: "1.0.0"};
 __d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return u}});var s=r(d[0]),t=r(d[1]),l=r(d[2]);r(d[3]);var n=r(d[4]),c=r(d[5]),o=r(d[6]),b=r(d[7]),T=r(d[8]);function u(){const u=(0,s.c)(50),{t:f}=(0,l.useTranslation)(),h=(0,c.useColorScheme)(),x=n.Colors["dark"===h?"dark":"light"],{session:v}=(0,o.useAuth)(),j=(0,b.useUnreadCount)(!!v),N=x.background,_=x.tint;let k,y,p,C,S,B,I,L,M,O,P,A,U,q,w,z;u[0]!==x.text?(k={selected:{color:x.text}},u[0]=x.text,u[1]=k):k=u[1],u[2]!==f?(y=f("tabs.discover"),u[2]=f,u[3]=y):y=u[3],u[4]!==y?(p=(0,T.jsx)(t.NativeTabs.Trigger.Label,{children:y}),u[4]=y,u[5]=p):p=u[5],u[6]===Symbol.for("react.memo_cache_sentinel")?(C=(0,T.jsx)(t.NativeTabs.Trigger.Icon,{sf:{default:"magnifyingglass",selected:"magnifyingglass"},md:"search"}),u[6]=C):C=u[6],u[7]!==p?(S=(0,T.jsxs)(t.NativeTabs.Trigger,{name:"index",children:[p,C]}),u[7]=p,u[8]=S):S=u[8],u[9]!==f?(B=f("tabs.deals"),u[9]=f,u[10]=B):B=u[10],u[11]!==B?(I=(0,T.jsx)(t.NativeTabs.Trigger.Label,{children:B}),u[11]=B,u[12]=I):I=u[12],u[13]===Symbol.for("react.memo_cache_sentinel")?(L=(0,T.jsx)(t.NativeTabs.Trigger.Icon,{sf:{default:"hands.sparkles",selected:"hands.sparkles.fill"},src:r(d[9])}),u[13]=L):L=u[13],u[14]!==I?(M=(0,T.jsxs)(t.NativeTabs.Trigger,{name:"deals",children:[I,L]}),u[14]=I,u[15]=M):M=u[15],u[16]!==f?(O=f("tabs.create"),u[16]=f,u[17]=O):O=u[17],u[18]!==O?(P=(0,T.jsx)(t.NativeTabs.Trigger.Label,{children:O}),u[18]=O,u[19]=P):P=u[19],u[20]===Symbol.for("react.memo_cache_sentinel")?(A=(0,T.jsx)(t.NativeTabs.Trigger.Icon,{sf:{default:"plus.circle",selected:"plus.circle.fill"},md:"add_circle"}),u[20]=A):A=u[20],u[21]!==P?(U=(0,T.jsxs)(t.NativeTabs.Trigger,{name:"create",children:[P,A]}),u[21]=P,u[22]=U):U=u[22],u[23]!==f?(q=f("tabs.inbox"),u[23]=f,u[24]=q):q=u[24],u[25]!==q?(w=(0,T.jsx)(t.NativeTabs.Trigger.Label,{children:q}),u[25]=q,u[26]=w):w=u[26],u[27]===Symbol.for("react.memo_cache_sentinel")?(z=(0,T.jsx)(t.NativeTabs.Trigger.Icon,{sf:{default:"bell",selected:"bell.fill"},md:"notifications"}),u[27]=z):z=u[27];const D=!j.data,E=j.data?String(Math.min(j.data,99)):void 0;let F,G,H,J,K,Q,R;return u[28]!==D||u[29]!==E?(F=(0,T.jsx)(t.NativeTabs.Trigger.Badge,{hidden:D,children:E}),u[28]=D,u[29]=E,u[30]=F):F=u[30],u[31]!==w||u[32]!==F?(G=(0,T.jsxs)(t.NativeTabs.Trigger,{name:"inbox",children:[w,z,F]}),u[31]=w,u[32]=F,u[33]=G):G=u[33],u[34]!==f?(H=f("tabs.me"),u[34]=f,u[35]=H):H=u[35],u[36]!==H?(J=(0,T.jsx)(t.NativeTabs.Trigger.Label,{children:H}),u[36]=H,u[37]=J):J=u[37],u[38]===Symbol.for("react.memo_cache_sentinel")?(K=(0,T.jsx)(t.NativeTabs.Trigger.Icon,{sf:{default:"person.circle",selected:"person.circle.fill"},md:"account_circle"}),u[38]=K):K=u[38],u[39]!==J?(Q=(0,T.jsxs)(t.NativeTabs.Trigger,{name:"me",children:[J,K]}),u[39]=J,u[40]=Q):Q=u[40],u[41]!==x.background||u[42]!==_||u[43]!==M||u[44]!==U||u[45]!==k||u[46]!==G||u[47]!==Q||u[48]!==S?(R=(0,T.jsxs)(t.NativeTabs,{backgroundColor:N,indicatorColor:n.Brand.lime,tintColor:_,labelStyle:k,badgeBackgroundColor:n.Brand.lime,badgeTextColor:n.Brand.ink,children:[S,M,U,G,Q]}),u[41]=x.background,u[42]=_,u[43]=M,u[44]=U,u[45]=k,u[46]=G,u[47]=Q,u[48]=S,u[49]=R):R=u[49],R}},764,[825,801,826,104,827,828,829,830,6,831]);
 __d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,"__esModule",{value:!0}),(function(t,n){for(var o in n)Object.defineProperty(t,o,{enumerable:!0,get:Object.getOwnPropertyDescriptor(n,o).get})})(e,{get NativeTabTrigger(){return t.NativeTabTrigger},get NativeTabs(){return n.NativeTabs},get createNativeTabsProps(){return o.createNativeTabsProps}});const t=r(d[0]),n=r(d[1]),o=r(d[2])},801,[700,802,803]);
@@ -24,25 +24,25 @@ __d(function(g,r,_i,a,m,e,d){"use strict";var n,t=Object.create,o=Object.defineP
 __d(function (global, require, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, exports, dependencyMap) {
   module.exports = Object.assign({
     "tabText": "EFtDwW_tabText",
+    "tabBadge": "EFtDwW_tabBadge",
     "navigationMenuRoot": "EFtDwW_navigationMenuRoot",
-    "navigationMenuTrigger": "EFtDwW_navigationMenuTrigger",
     "tabContent": "EFtDwW_tabContent",
     "nativeTabsContainer": "EFtDwW_nativeTabsContainer",
-    "tabBadge": "EFtDwW_tabBadge",
-    "emptyTabBadge": "EFtDwW_emptyTabBadge"
+    "emptyTabBadge": "EFtDwW_emptyTabBadge",
+    "navigationMenuTrigger": "EFtDwW_navigationMenuTrigger"
   }, {
     unstable_styles: {
       "tabText": {
         "$$css": true,
         "_": "EFtDwW_tabText"
       },
+      "tabBadge": {
+        "$$css": true,
+        "_": "EFtDwW_tabBadge"
+      },
       "navigationMenuRoot": {
         "$$css": true,
         "_": "EFtDwW_navigationMenuRoot"
-      },
-      "navigationMenuTrigger": {
-        "$$css": true,
-        "_": "EFtDwW_navigationMenuTrigger"
       },
       "tabContent": {
         "$$css": true,
@@ -52,13 +52,13 @@ __d(function (global, require, _$$_IMPORT_DEFAULT, _$$_IMPORT_ALL, module, expor
         "$$css": true,
         "_": "EFtDwW_nativeTabsContainer"
       },
-      "tabBadge": {
-        "$$css": true,
-        "_": "EFtDwW_tabBadge"
-      },
       "emptyTabBadge": {
         "$$css": true,
         "_": "EFtDwW_emptyTabBadge"
+      },
+      "navigationMenuTrigger": {
+        "$$css": true,
+        "_": "EFtDwW_navigationMenuTrigger"
       }
     }
   }, {});
