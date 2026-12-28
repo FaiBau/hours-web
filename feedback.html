@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Hours</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <meta name="theme-color" content="#9FC93A">
+<link rel="preload" href="/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css" as="style">
+<link rel="stylesheet" href="/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css">
+    <script>
+      (function () {
+        function works(name) {
+          try { var s = window[name]; s.setItem('__hours_test', '1'); s.removeItem('__hours_test'); return true; } catch (e) { return false; }
+        }
+        function memory() {
+          var data = {};
+          return {
+            getItem: function (k) { return Object.prototype.hasOwnProperty.call(data, k) ? data[k] : null; },
+            setItem: function (k, v) { data[k] = String(v); },
+            removeItem: function (k) { delete data[k]; },
+            clear: function () { data = {}; },
+            key: function (i) { return Object.keys(data)[i] || null; },
+            get length() { return Object.keys(data).length; }
+          };
+        }
+        ['localStorage', 'sessionStorage'].forEach(function (name) {
+          if (works(name)) return;
+          try {
+            Object.defineProperty(window, name, { value: memory(), configurable: true, writable: true });
+            window.__hoursMemoryStorage = true;
+          } catch (e) {}
+        });
+      })();
+    </script>
+    <meta name="description" content="Hours – the skill-offering platform." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Hours" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js'); });
+      }
+    </script>
+      <link rel="preconnect" href="https://qkpfhoksvpjmhxnerjdp.supabase.co" crossorigin>
+    <script>
+      (function () {
+        try {
+          var files = {"approvals":["approvals-1db7c8f815b28f722c887f3a67ffcd33.js"],"ar":["ar-82d87fdde9377155e201ea75f1ef6db2.js"],"blocked":["blocked-be2fff70619e0b803d1e03c44e8ee66b.js"],"contributions":["contributions-354eca0e0335c1d8e71f5ba67344558a.js"],"create":["create-a70119a504e1f49aff6a9099d9ffc7ed.js"],"de":["de-629c8b2617ca0d3ae74d54e759a17440.js"],"deals":["deals-ce157ef12e69adaa5a2cdd87db090f51.js","deals-ce40cc64a37ec0e2e5b22c63fee6144d.js"],"disputes":["disputes-730e6dbd025b7b85184dc1593a8ba2fc.js"],"edit":["edit-6437cba787346354815dbd59d18bbb25.js"],"feedback":["feedback-78eebd92e6f78b393df3bc5be3ab45b8.js"],"first-offers":["first-offers-c03ed5c2ebfe4a0d3cb9da1267e9a37a.js"],"glossary":["glossary-7dfb9b6d528b453d9f09a0aa806f6f15.js"],"guidelines":["guidelines-8a1b27c1ee80bf698c57bed160f79342.js"],"history":["history-3b9610ae0eccf8fba2d1ad12804977ab.js"],"inbox":["inbox-a61744ca34dbf3ff4a1b05bc51393307.js"],"index":["index-ed5842f5af9402843fe9f8144792fd1e.js"],"interests":["interests-6517bf45e27e475b2a2be9f04464f6e5.js"],"listings":["listings-9e66af7d1a26c51f92af8bd945749db0.js"],"me":["me-ac8d8786e5c58e484b1fb77028690433.js"],"members":["members-1ea6edd4c76c8e8646b80eb15bc62eb2.js"],"my-languages":["my-languages-ea9413e1921447b18af65e35e25ad1c9.js"],"my-listings":["my-listings-bfbe125f923dd57836001576dbb23310.js"],"my-skills":["my-skills-9c89305e66a5a61121a3dd340df6a1d7.js"],"name-setup":["name-setup-3f39c5e97c7dd5857664c0d744f9e7f6.js"],"numbers":["numbers-2bfd481a76c6578c6f186f8cb03af63d.js"],"polls":["polls-4e5925cbbedc96ea941e78a34ae7f456.js"],"reports":["reports-fc84ed44e8c40d13de832d955da218b4.js"],"sign-in":["sign-in-73ff657771926b9a8488a633b70e6d70.js"],"skill-suggestions":["skill-suggestions-d0dd81c85967a08b7f6ead19dcfcd9d4.js"],"skills-setup":["skills-setup-5472095f4ba5bab6aa4b9cad662e7c11.js"],"tr":["tr-11b34964632588ddf2a8d3ffd8f74525.js"],"welcome":["welcome-5ed3ad50cbd8f44887ab9669a68ab67e.js"],"[deal]":["[deal]-431ff4001cc562b6de0b73dd6d19b63f.js","[deal]-708359f21297fd95d0968bb459f113a3.js"],"[id]":["[id]-2684a999e60991f9efd4f0fb80ec5dc6.js","[id]-73dbc09dc4023520318e496d2136b77a.js","[id]-a67e7cd830bd8cf6f40aae36c3c4ebc1.js","[id]-aa0591ea0a0b79a1a3b01032dfa71dd9.js","[id]-aa389afb7f7ee47e2e21b30db3866e5e.js","[id]-bdbc47cf6b362d6d9851122e562a6c5e.js"],"_layout":["_layout-1b94a0d644004b5607d68a7fdc0cad89.js","_layout-60447df8491bb37532e25be80cf7e6c8.js","_layout-6f14a1f06abb142e30d82eb36d73fc1d.js"]};
+          var signedIn = false;
+          for (var i = 0; i < localStorage.length; i++) if (/^sb-.*-auth-token$/.test(localStorage.key(i))) signedIn = true;
+          // The same rule as lib/language.ts: the member's choice, else the browser's first language, else English.
+          var language = localStorage.getItem('hours.language');
+          if (!/^(de|en|ar|tr)$/.test(language)) language = ((navigator.languages && navigator.languages[0]) || navigator.language || '').slice(0, 2).toLowerCase();
+          var names = ['_layout', language];
+          if (!signedIn) names.push('sign-in');
+          else {
+            var last = location.pathname.split('/').filter(Boolean).pop() || 'index';
+            if (files[last]) names.push(last);
+            else names.push('[id]', '[deal]');
+          }
+          names.forEach(function (name) {
+            (files[name] || []).forEach(function (file) {
+              var link = document.createElement('link');
+              link.rel = 'preload';
+              link.as = 'script';
+              link.href = '/_expo/static/js/web/' + file;
+              document.head.appendChild(link);
+            });
+          });
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+    <div id="boot" role="status" style="position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;background:#fff;font:17px/1.5 -apple-system,system-ui,sans-serif;color:#18201a;text-align:center;padding:24px;overflow:auto">
+      <div style="max-width:420px">
+        <img src="/icons/apple-touch-icon.png" width="80" height="80" alt="Hours" style="display:block;margin:0 auto 16px;border-radius:18px">
+        <p style="margin:0"><span lang="de">Hours lädt …</span><br><span style="color:#56604f">Hours is loading …</span></p>
+        <p id="boot-slow" style="display:none;margin:16px 0 0;color:#56604f;font-size:15px"><span lang="de">Dauert es lange? Prüfe deine Internetverbindung und lade die Seite neu.</span><br>Taking long? Check your internet connection and reload the page.</p>
+        <p id="boot-info" style="display:none;margin:16px 0 0;color:#56604f;font-size:12px;line-height:1.4;word-break:break-word;text-align:left"></p>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var boot = document.getElementById('boot');
+        var root = document.getElementById('root');
+        var info = document.getElementById('boot-info');
+        var started = Date.now();
+        var errors = [];
+        function show() {
+          var ua = navigator.userAgent;
+          var os = (ua.match(/OS (\d+[_\d]*)/) || ua.match(/Version\/([\d.]+)/) || ['', '?'])[1].replace(/_/g, '.');
+          var lines = ['Info for Hours (send a screenshot to info@hours.berlin):',
+            'System ' + os + ' · ' + Math.round((Date.now() - started) / 1000) + ' s · page parts ' + (root ? root.getElementsByTagName('*').length : -1)];
+          info.textContent = lines.concat(errors.slice(0, 4)).join('\n');
+          info.style.whiteSpace = 'pre-wrap';
+          info.style.display = 'block';
+        }
+        window.addEventListener('error', function (e) {
+          var t = e.target;
+          if (t && t !== window && (t.src || t.href)) errors.push('Not loaded: ' + String(t.src || t.href).split('/').pop());
+          else errors.push('Error: ' + String(e.message || e.error || 'unknown').slice(0, 200) + (e.filename ? ' (' + e.filename.split('/').pop() + ':' + e.lineno + ')' : ''));
+          if (boot.isConnected) show();
+        }, true);
+        window.addEventListener('unhandledrejection', function (e) {
+          var r = e.reason;
+          errors.push('Error: ' + String((r && (r.message || r)) || 'unknown').slice(0, 200));
+          if (boot.isConnected) show();
+        });
+        var timer = setTimeout(function () { document.getElementById('boot-slow').style.display = 'block'; show(); }, 15000);
+        function check() {
+          if (root && root.innerText && root.innerText.trim()) { clearTimeout(timer); observer.disconnect(); boot.remove(); setTimeout(warm, 1500); }
+        }
+        // 3. The first screen is shown: the service worker now fetches the other screens and keeps them (sw.js).
+        function warm() {
+          if (!('serviceWorker' in navigator)) return;
+          var c = navigator.connection;
+          if (c && c.saveData) return;
+          navigator.serviceWorker.ready.then(function (r) { if (r.active) r.active.postMessage('warm'); }).catch(function () {});
+        }
+        var observer = new MutationObserver(check);
+        observer.observe(root, { childList: true, subtree: true, characterData: true });
+      })();
+    </script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-a75cbb0a3bb0b930e7b6db73a09a7b53.js" defer></script><script src="/_expo/static/js/web/__common-e9475aa21695bebe5ba83e8a1d3728df.js" defer></script><script src="/_expo/static/js/web/entry-52bb29f5527e124e3ed3ed45263939a5.js" defer></script>
+</body>
+</html>
